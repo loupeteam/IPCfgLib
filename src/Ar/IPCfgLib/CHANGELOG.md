@@ -1,5 +1,7 @@
 # Change log
 
+- 4.0.0 - Migrate to Automation Studio 6. Major version bump for AS6 compatibility.
+
 - 3.1.2 - Migrate from AsString to AsBrStr.
 
 - V3.01.1 - Convert Device Name to uppercase.
